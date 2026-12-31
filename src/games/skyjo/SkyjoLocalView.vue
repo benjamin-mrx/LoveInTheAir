@@ -445,8 +445,8 @@ onBeforeUnmount(() => {
     </Transition>
 
     <section v-if="showStartForm" class="setup-panel">
-      <p class="eyebrow">NOTRE UNIVERS</p>
-      <h1 class="hero-title">Une partie de Skyjo ♡</h1>
+      <p class="eyebrow">LoveInTheAir</p>
+      <h1 class="hero-title">Configuration de la partie de Skyjo</h1>
       <p class="setup-description">
         Saisissez les noms des deux joueurs, puis choisissez la condition qui mettra fin à la
         partie.
@@ -505,7 +505,7 @@ onBeforeUnmount(() => {
 
     <section v-else-if="game" class="game-area">
       <header class="game-heading">
-        <h1>Skyjo <span aria-hidden="true">♡</span></h1>
+        <h1>Skyjo</h1>
         <p>{{ phaseMessage }}</p>
       </header>
 

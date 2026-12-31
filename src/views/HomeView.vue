@@ -10,7 +10,7 @@
         à distance.
       </p>
 
-      <RouterLink to="/games" class="button-primary discover"> Découvrir nos jeux ♡ </RouterLink>
+      <RouterLink to="/games" class="button-primary discover"> Découvrir nos jeux </RouterLink>
 
       <div class="sparkles" aria-hidden="true">✦　✧　·　✧　✦</div>
     </section>

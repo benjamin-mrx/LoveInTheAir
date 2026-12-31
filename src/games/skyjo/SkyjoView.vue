@@ -6,8 +6,8 @@ const modes = [
     title: 'En ligne',
     description: 'Affrontez-vous à distance, chacun depuis son appareil.',
     icon: '🌐',
-    available: false,
-    to: '',
+    available: true,
+    to: '/games/skyjo/online',
   },
   {
     title: 'En local',
@@ -32,8 +32,8 @@ const modes = [
       <RouterLink to="/games" class="back-link"> ← Retour aux jeux </RouterLink>
 
       <header class="menu-header">
-        <p class="eyebrow">NOTRE UNIVERS</p>
-        <h1 class="hero-title">Skyjo ♡</h1>
+        <p class="eyebrow">LoveInTheAir</p>
+        <h1 class="hero-title">Skyjo</h1>
         <p class="intro">Comment souhaitez-vous jouer ? Choisissez votre mode de jeu.</p>
       </header>
 

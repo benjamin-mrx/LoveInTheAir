@@ -1,6 +1,6 @@
 <template>
   <main class="category-page">
-    <p class="eyebrow">NOTRE UNIVERS</p>
+    <p class="eyebrow">LoveInTheAir</p>
     <h1 class="hero-title">Nos musiques 🎮</h1>
     <p>La liste des musiques qu'on veut partager ou qui ont une signification spéciales.</p>
     <p class="coming-soon">De nouvelles musiques arrivent bientôt ♡</p>

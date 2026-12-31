@@ -35,7 +35,7 @@ const games: Game[] = [
 <template>
   <main class="games-page">
     <header class="games-header">
-      <p class="eyebrow">NOTRE UNIVERS</p>
+      <p class="eyebrow">LoveInTheAir</p>
       <h1 class="hero-title">Nos jeux 🎮</h1>
       <p class="games-intro">
         Des classiques, un peu de compétition et surtout de bons moments à partager ensemble. ♡
@@ -88,14 +88,13 @@ const games: Game[] = [
               <span aria-hidden="true">♟</span>
               {{ game.players }}
             </p>
-            <span class="game-link muted-link"> En préparation ♡ </span>
+            <span class="game-link muted-link"> En préparation ...</span>
           </div>
         </article>
       </template>
     </section>
 
     <footer class="games-footer">
-      <span aria-hidden="true">♡</span>
       <p>D'autres jeux viendront agrandir notre collection.</p>
     </footer>
   </main>

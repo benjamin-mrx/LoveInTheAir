@@ -1,9 +1,9 @@
 <template>
   <main class="category-page">
-    <p class="eyebrow">NOTRE UNIVERS</p>
+    <p class="eyebrow">LoveInTheAir</p>
     <h1 class="hero-title">Serie et Film</h1>
     <p>Liste des séries et film qu'on veut regarder avec des liens pour y regarder.</p>
-    <p class="coming-soon">Des nouveautés arrivent bientôt ♡</p>
+    <p class="coming-soon">Des nouveautés arrivent bientôt</p>
   </main>
 </template>
 

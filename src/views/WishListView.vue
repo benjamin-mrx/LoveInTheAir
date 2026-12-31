@@ -1,9 +1,9 @@
 <template>
   <main class="category-page">
-    <p class="eyebrow">NOTRE UNIVERS</p>
+    <p class="eyebrow">LoveInTheAir</p>
     <h1 class="hero-title">Notre wish list</h1>
     <p>Liste des activités, voyages, cadeaux... que l'on souhaite dans notre vie</p>
-    <p class="coming-soon">Work In Progress ♡</p>
+    <p class="coming-soon">Work In Progress...</p>
   </main>
 </template>
 

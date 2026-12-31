@@ -1,9 +1,9 @@
 <template>
   <main class="category-page">
-    <p class="eyebrow">NOTRE UNIVERS</p>
+    <p class="eyebrow">LoveInTheAir</p>
     <h1 class="hero-title">Surprise...</h1>
     <p>Parfois, des choses apparaitront ici...</p>
-    <p class="coming-soon">Rien à voir pour le moment ♡</p>
+    <p class="coming-soon">Rien à signaler ici actuellement</p>
   </main>
 </template>
 

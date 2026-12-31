@@ -27,7 +27,12 @@ const router = createRouter({
     {
       path: '/games/skyjo/ai',
       name: 'skyjo-ai',
-      component: () => import('../games/skyjo//SkyjoAiView.vue'),
+      component: () => import('../games/skyjo/SkyjoAiView.vue'),
+    },
+    {
+      path: '/games/skyjo/online',
+      name: 'skyjo-online',
+      component: () => import('../games/skyjo/SkyjoOnlineView.vue'),
     },
     {
       path: '/series-films',
